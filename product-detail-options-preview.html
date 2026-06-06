@@ -1,0 +1,494 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product Detail Options</title>
+    <style>
+      :root {
+        --bg: #07101c;
+        --panel: #101a28;
+        --text: rgba(255, 255, 255, 0.95);
+        --muted: rgba(165, 184, 206, 0.82);
+        --accent: #39b7ff;
+        --accent-2: #8ad9ff;
+        --green: #91e7c4;
+        --line: rgba(255, 255, 255, 0.08);
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        min-height: 100vh;
+        margin: 0;
+        padding: 44px 5vw;
+        color: var(--text);
+        background:
+          radial-gradient(circle at 50% 0%, rgba(57, 183, 255, 0.2), transparent 36%),
+          linear-gradient(180deg, #0b1423, #020611 86%);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      }
+
+      .page-heading {
+        max-width: 980px;
+        margin: 0 auto 30px;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: clamp(34px, 5vw, 56px);
+        line-height: 0.98;
+        letter-spacing: 0;
+      }
+
+      .page-heading p {
+        max-width: 760px;
+        margin: 12px 0 0;
+        color: var(--muted);
+        font-size: 18px;
+        font-weight: 650;
+        line-height: 1.35;
+      }
+
+      .options {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(280px, 1fr));
+        gap: 22px;
+      }
+
+      .option {
+        min-height: 820px;
+        border-radius: 30px;
+        padding: 24px;
+        background:
+          radial-gradient(circle at 82% 0%, rgba(138, 217, 255, 0.14), transparent 32%),
+          rgba(12, 21, 34, 0.92);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        box-shadow: 0 30px 70px rgba(0, 0, 0, 0.3);
+      }
+
+      .option-label {
+        color: var(--accent-2);
+        font-size: 13px;
+        font-weight: 900;
+      }
+
+      .option h2 {
+        margin: 6px 0 7px;
+        font-size: 27px;
+        line-height: 1.02;
+      }
+
+      .option-copy {
+        margin: 0 0 18px;
+        color: var(--muted);
+        font-size: 14px;
+        font-weight: 650;
+        line-height: 1.35;
+      }
+
+      .phone-tab {
+        border-radius: 28px;
+        padding: 14px;
+        background: #0a1220;
+        border: 1px solid rgba(255, 255, 255, 0.09);
+        overflow: hidden;
+      }
+
+      .back {
+        width: fit-content;
+        border-radius: 999px;
+        padding: 7px 10px;
+        color: var(--text);
+        background: rgba(255, 255, 255, 0.055);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        font-size: 11px;
+        font-weight: 850;
+      }
+
+      .hero {
+        margin-top: 14px;
+        border-radius: 24px;
+        padding: 16px;
+        background:
+          radial-gradient(circle at 82% 0%, rgba(138, 217, 255, 0.18), transparent 40%),
+          rgba(255, 255, 255, 0.045);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+      }
+
+      .hero-top {
+        display: grid;
+        grid-template-columns: 60px 1fr;
+        gap: 12px;
+        align-items: center;
+      }
+
+      .icon {
+        width: 60px;
+        height: 60px;
+        border-radius: 18px;
+        object-fit: cover;
+        background: linear-gradient(145deg, var(--accent-2), var(--accent));
+      }
+
+      .hero strong {
+        display: block;
+        font-size: 22px;
+        line-height: 1.02;
+      }
+
+      .hero em {
+        display: block;
+        margin-top: 5px;
+        color: var(--muted);
+        font-size: 12px;
+        font-style: normal;
+        font-weight: 750;
+        line-height: 1.25;
+      }
+
+      .hero p {
+        margin: 13px 0 0;
+        color: color-mix(in srgb, var(--text) 84%, white 16%);
+        font-size: 12.5px;
+        font-weight: 650;
+        line-height: 1.42;
+      }
+
+      .pills {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 7px;
+        margin-top: 12px;
+      }
+
+      .pill {
+        border-radius: 999px;
+        padding: 5px 8px;
+        color: color-mix(in srgb, var(--accent-2) 92%, white 8%);
+        background: rgba(138, 217, 255, 0.1);
+        border: 1px solid rgba(138, 217, 255, 0.14);
+        font-size: 10px;
+        font-weight: 900;
+        line-height: 1;
+      }
+
+      .impact-row {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 8px;
+        margin-top: 12px;
+      }
+
+      .metric {
+        border-radius: 16px;
+        padding: 10px;
+        background: rgba(138, 217, 255, 0.1);
+        border: 1px solid rgba(138, 217, 255, 0.14);
+      }
+
+      .metric strong {
+        display: block;
+        font-size: 19px;
+        line-height: 1;
+      }
+
+      .metric span {
+        display: block;
+        margin-top: 5px;
+        color: var(--muted);
+        font-size: 10px;
+        font-weight: 850;
+        line-height: 1.12;
+      }
+
+      .section-title {
+        margin: 18px 0 10px;
+      }
+
+      .section-title span {
+        color: var(--accent-2);
+        font-size: 11px;
+        font-weight: 900;
+      }
+
+      .section-title strong {
+        display: block;
+        margin-top: 4px;
+        font-size: 18px;
+        line-height: 1.05;
+      }
+
+      .screen-strip {
+        display: flex;
+        gap: 10px;
+        overflow: hidden;
+      }
+
+      .phone-shot {
+        flex: 0 0 118px;
+        height: 208px;
+        border-radius: 24px;
+        padding: 9px;
+        background: linear-gradient(160deg, #202a36, #060b13);
+        border: 1px solid rgba(255, 255, 255, 0.12);
+      }
+
+      .phone-shot img,
+      .phone-shot .mock {
+        width: 100%;
+        height: 100%;
+        border-radius: 17px;
+        object-fit: cover;
+        background:
+          radial-gradient(circle at 50% 20%, rgba(138, 217, 255, 0.22), transparent 34%),
+          rgba(255, 255, 255, 0.045);
+      }
+
+      .split-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 9px;
+        margin-top: 12px;
+      }
+
+      .proof-card,
+      .timeline-card,
+      .challenge-card {
+        border-radius: 18px;
+        padding: 12px;
+        background: rgba(255, 255, 255, 0.045);
+        border: 1px solid rgba(255, 255, 255, 0.075);
+      }
+
+      .proof-card strong,
+      .timeline-card strong,
+      .challenge-card strong {
+        display: block;
+        font-size: 14px;
+        line-height: 1.12;
+      }
+
+      .proof-card span,
+      .timeline-card span,
+      .challenge-card span {
+        display: block;
+        margin-top: 6px;
+        color: var(--muted);
+        font-size: 11px;
+        font-weight: 750;
+        line-height: 1.3;
+      }
+
+      .timeline {
+        display: grid;
+        gap: 9px;
+        margin-top: 12px;
+        padding-left: 16px;
+        border-left: 2px solid rgba(138, 217, 255, 0.18);
+      }
+
+      .timeline-card {
+        position: relative;
+      }
+
+      .timeline-card::before {
+        content: "";
+        position: absolute;
+        left: -22px;
+        top: 16px;
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        background: var(--accent-2);
+        box-shadow: 0 0 0 5px rgba(138, 217, 255, 0.12);
+      }
+
+      .compare {
+        display: grid;
+        gap: 9px;
+        margin-top: 12px;
+      }
+
+      .compare-row {
+        border-radius: 18px;
+        padding: 11px;
+        background: rgba(255, 255, 255, 0.045);
+        border: 1px solid rgba(255, 255, 255, 0.075);
+      }
+
+      .compare-row div {
+        display: flex;
+        justify-content: space-between;
+        gap: 10px;
+        color: var(--muted);
+        font-size: 11px;
+        font-weight: 850;
+      }
+
+      .bar {
+        height: 7px;
+        margin-top: 8px;
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.08);
+        overflow: hidden;
+      }
+
+      .bar i {
+        display: block;
+        height: 100%;
+        width: var(--w);
+        border-radius: inherit;
+        background: linear-gradient(90deg, var(--accent), var(--green));
+      }
+
+      .cta {
+        display: flex;
+        justify-content: center;
+        margin-top: 16px;
+        border-radius: 16px;
+        padding: 12px;
+        color: #06101a;
+        background: linear-gradient(120deg, var(--accent), var(--accent-2));
+        font-size: 12px;
+        font-weight: 950;
+      }
+
+      @media (max-width: 1080px) {
+        .options {
+          grid-template-columns: 1fr;
+        }
+
+        .option {
+          min-height: auto;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="page-heading">
+      <h1>Product Detail Page Renovation Options</h1>
+      <p>Three safer directions we can try without touching the current page yet: a recruiter brief, a product story, or an engineering proof view.</p>
+    </header>
+
+    <main class="options">
+      <section class="option">
+        <div class="option-label">Option A</div>
+        <h2>Recruiter Brief Detail</h2>
+        <p class="option-copy">Best for fast screening: what the app is, your role, impact, screenshots, and skills in one clean flow.</p>
+        <div class="phone-tab">
+          <div class="back">Back to Apps</div>
+          <section class="hero">
+            <div class="hero-top">
+              <img class="icon" src="./assets/appmysite/appmysite.webp" alt="" />
+              <div>
+                <strong>AppMySite</strong>
+                <em>SaaS app-builder runtime</em>
+              </div>
+            </div>
+            <p>Shared mobile runtime for customer-generated apps across Custom, Web to App, WordPress, WooCommerce, and Shopify preview flows.</p>
+            <div class="pills">
+              <span class="pill">SDE II</span><span class="pill">iOS + Android</span><span class="pill">AI-assisted delivery</span>
+            </div>
+          </section>
+          <div class="impact-row">
+            <div class="metric"><strong>5</strong><span>preview products</span></div>
+            <div class="metric"><strong>25%</strong><span>faster launch</span></div>
+            <div class="metric"><strong>30%</strong><span>fewer config errors</span></div>
+          </div>
+          <div class="section-title"><span>Product Screens</span><strong>Preview flows customers use before launch</strong></div>
+          <div class="screen-strip">
+            <div class="phone-shot"><img src="./assets/appmysite/customapp.webp" alt="" /></div>
+            <div class="phone-shot"><img src="./assets/appmysite/webtoapp.webp" alt="" /></div>
+            <div class="phone-shot"><img src="./assets/appmysite/wp.webp" alt="" /></div>
+          </div>
+          <div class="split-grid">
+            <div class="proof-card"><strong>Skills</strong><span>Swift, SwiftUI, Kotlin, Firebase, REST APIs, CI/CD</span></div>
+            <div class="proof-card"><strong>Ownership</strong><span>Runtime architecture, previews, launch optimization, release cleanup</span></div>
+          </div>
+          <div class="cta">Preview apps on Google Play</div>
+        </div>
+      </section>
+
+      <section class="option">
+        <div class="option-label">Option B</div>
+        <h2>Product Story Detail</h2>
+        <p class="option-copy">Best if we want each app to feel like a mini case study: context, product problem, engineering moves, outcome.</p>
+        <div class="phone-tab">
+          <div class="back">Back to Apps</div>
+          <section class="hero">
+            <div class="hero-top">
+              <img class="icon" src="./assets/instahop/icon.png" alt="" />
+              <div>
+                <strong>instaHOP</strong>
+                <em>AI travel assistant</em>
+              </div>
+            </div>
+            <p>Travel planning app with heavy UI screens, live location context, image-rich views, and API-backed itinerary state.</p>
+          </section>
+          <div class="timeline">
+            <div class="timeline-card"><strong>Context</strong><span>Travelers needed personalized journeys, maps, itinerary context, and nearby suggestions.</span></div>
+            <div class="timeline-card"><strong>My move</strong><span>Managed image loading, API data binding, and location-aware state updates.</span></div>
+            <div class="timeline-card"><strong>Outcome</strong><span>Rich screens stayed readable and responsive while data and images loaded.</span></div>
+          </div>
+          <div class="section-title"><span>Experience</span><strong>Real screens, then engineering proof</strong></div>
+          <div class="screen-strip">
+            <div class="phone-shot"><img src="./assets/instahop/screen-1.png" alt="" /></div>
+            <div class="phone-shot"><img src="./assets/instahop/screen-3.png" alt="" /></div>
+            <div class="phone-shot"><img src="./assets/instahop/screen-5.png" alt="" /></div>
+          </div>
+          <div class="pills">
+            <span class="pill">Live Location</span><span class="pill">Geofencing</span><span class="pill">API state</span><span class="pill">Heavy UI</span>
+          </div>
+          <div class="cta">Open live app</div>
+        </div>
+      </section>
+
+      <section class="option">
+        <div class="option-label">Option C</div>
+        <h2>Engineering Proof Detail</h2>
+        <p class="option-copy">Best for senior roles: puts challenges, fixes, and before/after impact above screenshots.</p>
+        <div class="phone-tab">
+          <div class="back">Back to Apps</div>
+          <section class="hero">
+            <div class="hero-top">
+              <img class="icon" src="./assets/onsurity/icon.jpg" alt="" />
+              <div>
+                <strong>Onsurity</strong>
+                <em>Healthcare benefits platform</em>
+              </div>
+            </div>
+            <p>Healthcare app where reliability, memory, chat, teleconsultation, and laggy UI fixes mattered more than decorative polish.</p>
+          </section>
+          <div class="impact-row">
+            <div class="metric"><strong>35%</strong><span>memory reduction</span></div>
+            <div class="metric"><strong>4.58</strong><span>App Store rating</span></div>
+            <div class="metric"><strong>1,406</strong><span>ratings</span></div>
+          </div>
+          <div class="section-title"><span>Challenges</span><strong>Problem → fix → proof</strong></div>
+          <div class="compare">
+            <div class="compare-row">
+              <div><span>Memory pressure</span><b>-35%</b></div>
+              <div class="bar"><i style="--w: 76%"></i></div>
+            </div>
+            <div class="compare-row">
+              <div><span>Laggy screens</span><b>Smoother UI</b></div>
+              <div class="bar"><i style="--w: 68%"></i></div>
+            </div>
+            <div class="compare-row">
+              <div><span>Crash clusters</span><b>Resolved</b></div>
+              <div class="bar"><i style="--w: 82%"></i></div>
+            </div>
+          </div>
+          <div class="split-grid">
+            <div class="challenge-card"><strong>Skills</strong><span>Swift, MVVM, Firebase, Crashlytics, Push Notifications</span></div>
+            <div class="challenge-card"><strong>Ownership</strong><span>Memory audits, lifecycle cleanup, crash triage, release stability</span></div>
+          </div>
+          <div class="cta">Open live app</div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

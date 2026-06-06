@@ -1,0 +1,41 @@
+{
+  "icons": {
+    "swift": "https://cdn-icons-png.flaticon.com/512/732/732250.png",
+    "swiftui": "https://developer.apple.com/assets/elements/icons/swiftui/swiftui-256x256_2x.png",
+    "kotlin": "https://icon.icepanel.io/Technology/svg/Kotlin.svg",
+    "ai": "https://png.pngtree.com/png-vector/20250205/ourlarge/pngtree-ai-icon-png-image_15382528.png",
+    "php": "https://cdn-icons-png.flaticon.com/512/5968/5968332.png",
+    "sql": "https://www.clipartmax.com/png/middle/243-2432711_azure-sql-database-icon.png",
+    "iot": "https://cdn-icons-png.flaticon.com/512/10355/10355707.png"
+  },
+  "summary": {
+    "swift": {
+      "file": "./assets/stack-icons/swift.png",
+      "contentType": "image/png"
+    },
+    "swiftui": {
+      "file": "./assets/stack-icons/swiftui.png",
+      "contentType": "image/png"
+    },
+    "kotlin": {
+      "file": "./assets/stack-icons/kotlin.svg",
+      "contentType": "image/svg+xml"
+    },
+    "ai": {
+      "file": "./assets/stack-icons/ai.png",
+      "contentType": "image/png"
+    },
+    "php": {
+      "file": "./assets/stack-icons/php.png",
+      "contentType": "image/png"
+    },
+    "sql": {
+      "file": "./assets/stack-icons/sql.png",
+      "contentType": "image/png"
+    },
+    "iot": {
+      "file": "./assets/stack-icons/iot.png",
+      "contentType": "image/png"
+    }
+  }
+}

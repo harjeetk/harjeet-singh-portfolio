@@ -1,0 +1,719 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Harjeet Singh - Senior iOS Developer portfolio designed as an iPhone app experience."
+    />
+    <title>Harjeet Singh - iOS Portfolio</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+    <div class="bg-orb orb-3"></div>
+
+    <main class="page">
+      <section class="phone-shell" aria-label="iPhone 17 Pro portfolio app">
+        <div class="phone-frame">
+          <div class="action-button"></div>
+          <div class="camera-control"></div>
+          <div class="volume-up"></div>
+          <div class="volume-down"></div>
+          <div class="mute-switch"></div>
+
+          <div class="dynamic-island">
+            <div class="island-camera"></div>
+            <div class="island-sensor"></div>
+          </div>
+
+          <div class="status-bar">
+            <span id="clock">9:41</span>
+            <div class="status-icons">
+              <span>5G</span>
+              <span class="battery">92%</span>
+            </div>
+          </div>
+
+          <div class="phone-screen">
+            <header class="screen-header">
+              <p class="screen-subtitle">Mobile App Developer</p>
+              <h1>Harjeet Singh</h1>
+            </header>
+
+            <section class="screen-content">
+              <article class="view active" id="view-home" data-view>
+                <div class="card summary-card">
+                  <div class="summary-heading">
+                    <p>Summary</p>
+                    <h2>Shipping mobile apps faster — with native craft and AI leverage.</h2>
+                  </div>
+
+                  <div class="summary-impact" aria-label="Highlighted impact">
+                    <div>
+                      <strong>60%</strong>
+                      <span>faster delivery</span>
+                    </div>
+                    <div>
+                      <strong>8+</strong>
+                      <span>features shipped</span>
+                    </div>
+                    <div>
+                      <strong>90%</strong>
+                      <span>issues resolved in 24h</span>
+                    </div>
+                  </div>
+
+                  <div class="summary-focus">
+                    <span>Currently focused on</span>
+                    <div>
+                      <b>AI-assisted delivery</b>
+                      <b>Android ramp-up</b>
+                      <b>Production stability</b>
+                    </div>
+                  </div>
+
+                  <div class="summary-philosophy">
+                    <span>Product mindset</span>
+                    <p>
+                      I treat mobile work as product work: the code has to be stable, the UI has to
+                      feel intentional, and the app has to mean something to the person using it.
+                    </p>
+                  </div>
+
+                  <div class="summary-copy">
+                    <article>
+                      <span>What I do</span>
+                      <p>
+                        I build production mobile apps across healthcare, IoT, travel, and social
+                        products — the kind that have users, edge cases, release pressure, and no
+                        patience for “works on my machine.”
+                      </p>
+                    </article>
+                    <article>
+                      <span>How I work</span>
+                      <p>
+                        I use Cursor AI and prompt engineering as part of the delivery loop: UI,
+                        business logic, debugging, and cleanup. Not to skip engineering — to remove
+                        the boring drag around it.
+                      </p>
+                    </article>
+                    <article>
+                      <span>Where I grew fast</span>
+                      <p>
+                        When Android coverage was needed, I picked up Kotlin and Jetpack Compose
+                        through AI-assisted development. Support noise dropped hard, and most issues
+                        started closing within 24 hours.
+                      </p>
+                    </article>
+                  </div>
+
+                  <div class="summary-value">
+                    <span>What I care about</span>
+                    <strong>Clean architecture, measurable impact, and code that does not return at 2am wearing a production incident badge.</strong>
+                  </div>
+                </div>
+              </article>
+
+              <article class="view" id="view-projects" data-view>
+                <div class="card apps-card">
+                  <div class="apps-heading">
+                    <p>App Store Showcase</p>
+                    <h2>Featured Apps</h2>
+                  </div>
+                  <div class="app-filter-bar" aria-label="Filter apps by feature">
+                    <button class="app-filter active" type="button" data-filter="all">
+                      All
+                    </button>
+                    <button class="app-filter" type="button" data-filter="chat">
+                      Chat
+                    </button>
+                    <button class="app-filter" type="button" data-filter="dating">
+                      Dating
+                    </button>
+                    <button class="app-filter" type="button" data-filter="social">
+                      Social
+                    </button>
+                    <button class="app-filter" type="button" data-filter="location">
+                      Location
+                    </button>
+                    <button class="app-filter" type="button" data-filter="notification">
+                      Notification
+                    </button>
+                    <button class="app-filter" type="button" data-filter="iot">
+                      IoT
+                    </button>
+                  </div>
+                  <ul class="project-list app-store-list" id="projects-list">
+                    <li class="project-item" data-project="appmysite" data-tags="notification" tabindex="0">
+                      <img
+                        class="project-icon"
+                        src="./assets/appmysite/appmysite.webp"
+                        alt=""
+                        loading="lazy"
+                      />
+                      <div class="project-copy">
+                        <strong>AppMySite</strong>
+                        <span>SaaS app-builder runtime</span>
+                        <em>SaaS runtime ownership</em>
+                      </div>
+                      <span class="project-chevron" aria-hidden="true"></span>
+                    </li>
+                    <li class="project-item" data-project="instahop" data-tags="location notification" tabindex="0">
+                      <img
+                        class="project-icon"
+                        src="./assets/instahop/icon.png"
+                        alt=""
+                        loading="lazy"
+                      />
+                      <div class="project-copy">
+                        <strong>instaHOP</strong>
+                        <span>AI travel assistant</span>
+                        <em>Heavy UI, images & APIs</em>
+                      </div>
+                      <span class="project-chevron" aria-hidden="true"></span>
+                    </li>
+                    <li class="project-item" data-project="parooz" data-tags="chat dating social location notification" tabindex="0">
+                      <img
+                        class="project-icon"
+                        src="./assets/other-apps/parooz.jpg"
+                        alt=""
+                        loading="lazy"
+                      />
+                      <div class="project-copy">
+                        <strong>Parooz</strong>
+                        <span>Dating and match experience</span>
+                        <em>Real-time chat</em>
+                      </div>
+                      <span class="project-chevron" aria-hidden="true"></span>
+                    </li>
+                    <li class="project-item" data-project="geokey" data-tags="location notification iot" tabindex="0">
+                      <img
+                        class="project-icon"
+                        src="./assets/geokey/icon.jpg"
+                        alt=""
+                        loading="lazy"
+                      />
+                      <div class="project-copy">
+                        <strong>Geokey</strong>
+                        <span>Business access control</span>
+                        <em>Bluetooth SDK access</em>
+                      </div>
+                      <span class="project-chevron" aria-hidden="true"></span>
+                    </li>
+                    <li class="project-item" data-project="onsurity" data-tags="chat notification" tabindex="0">
+                      <img
+                        class="project-icon"
+                        src="./assets/onsurity/icon.jpg"
+                        alt=""
+                        loading="lazy"
+                      />
+                      <div class="project-copy">
+                        <strong>Onsurity</strong>
+                        <span>Health benefits platform</span>
+                        <em>Memory & laggy UI fixes</em>
+                      </div>
+                      <span class="project-chevron" aria-hidden="true"></span>
+                    </li>
+                  </ul>
+                  <section class="other-projects" aria-label="Other shipped work">
+                    <div class="other-projects-heading">
+                      <p>More Shipped Work</p>
+                      <h3>App Store hall of fame</h3>
+                    </div>
+                    <div class="other-project-grid">
+                      <button class="other-project-item project-item" data-project="rinkrats" data-tags="chat social notification" type="button">
+                        <img src="./assets/other-apps/rinkrats.jpg" alt="" loading="lazy" />
+                        <span>Rink Rats</span>
+                      </button>
+                      <button class="other-project-item project-item" data-project="gorannet" data-tags="notification" type="button">
+                        <img src="./assets/other-apps/gorannet.jpg" alt="" loading="lazy" />
+                        <span>GoranNet</span>
+                      </button>
+                      <button class="other-project-item project-item" data-project="clubamerica" data-tags="social notification" type="button">
+                        <img src="./assets/other-apps/clubamerica.jpg" alt="" loading="lazy" />
+                        <span>Club América</span>
+                      </button>
+                      <button class="other-project-item project-item" data-project="erranddriver" data-tags="location notification" type="button">
+                        <img src="./assets/other-apps/erranddriver.jpg" alt="" loading="lazy" />
+                        <span>Errand Driver</span>
+                      </button>
+                    </div>
+                    <p class="project-hint">
+                      Additional NDA or delisted apps available as conversation context.
+                    </p>
+                  </section>
+                  <p class="filter-empty" id="filter-empty" hidden>
+                    No projects match this filter yet.
+                  </p>
+                </div>
+              </article>
+
+              <article class="view case-study-view" id="view-project-detail" data-view>
+                <button class="case-back" id="project-back-btn" type="button">
+                  Back to Apps
+                </button>
+
+                <section class="case-hero reveal-section">
+                  <div class="case-spotlight"></div>
+                  <div class="app-icon" id="detail-icon">OS</div>
+                  <p class="case-kicker" id="detail-category">
+                    Healthcare platform serving 50K+ users
+                  </p>
+                  <h2 id="detail-title">Project title</h2>
+                  <p id="detail-description">
+                    Detailed project information will appear here.
+                  </p>
+                  <button class="description-toggle" id="description-toggle" type="button">
+                    Read more
+                  </button>
+                  <div class="case-meta">
+                    <span id="detail-role">Senior iOS Engineer</span>
+                    <span id="detail-scale">Production-grade mobile architecture</span>
+                  </div>
+                </section>
+
+                <section class="case-section proof-strip reveal-section">
+                  <div class="impact-grid" id="detail-impact"></div>
+                </section>
+
+                <section class="case-section story-section reveal-section">
+                  <div class="challenge-list" id="detail-challenges"></div>
+                </section>
+
+                <section class="case-section showcase-section reveal-section">
+                  <div class="section-heading">
+                    <p id="detail-showcase-kicker">Store / Product Showcase</p>
+                    <h3 id="detail-showcase-title">Product screens built for real users</h3>
+                  </div>
+                  <div class="showcase-rail" id="detail-shots" aria-label="Project screenshots">
+                    <div class="phone-shot">
+                      <div class="shot-screen">Screen 1</div>
+                    </div>
+                    <div class="phone-shot">
+                      <div class="shot-screen">Screen 2</div>
+                    </div>
+                    <div class="phone-shot">
+                      <div class="shot-screen">Screen 3</div>
+                    </div>
+                  </div>
+                </section>
+
+                <section class="case-section reveal-section">
+                  <div class="section-heading">
+                    <p>Challenges</p>
+                    <h3>Problem, fix, proof</h3>
+                  </div>
+                  <div class="comparison-grid" id="detail-comparisons"></div>
+                </section>
+
+                <section class="case-section reveal-section">
+                  <div class="section-heading">
+                    <p>Skills</p>
+                    <h3>Skills used to ship and maintain the app</h3>
+                  </div>
+                  <div class="case-stack" id="detail-stack"></div>
+                </section>
+
+                <section class="case-section reveal-section">
+                  <div class="section-heading">
+                    <p>Ownership</p>
+                    <h3>My contributions across delivery and reliability</h3>
+                  </div>
+                  <div class="contribution-grid" id="detail-contributions"></div>
+                </section>
+
+                <a
+                  class="case-link"
+                  id="detail-link"
+                  href="#"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  Open live app
+                </a>
+              </article>
+
+              <article class="view" id="view-experience" data-view>
+                <div class="card journey-card">
+                  <div class="journey-heading">
+                    <p>Career Journey</p>
+                    <h2>Mobile apps shipped across SaaS, healthcare, travel, and IoT</h2>
+                  </div>
+
+                  <div class="journey-metrics" aria-label="Career summary">
+                    <div>
+                      <strong class="experience-years">9+</strong>
+                      <span>years experience</span>
+                    </div>
+                    <div>
+                      <strong>50K+</strong>
+                      <span>users shipped</span>
+                    </div>
+                    <div>
+                      <strong>100+</strong>
+                      <span>code reviews</span>
+                    </div>
+                  </div>
+
+                  <div class="accordion journey-arc" id="journey-accordion">
+                    <div class="acc-item journey-role current-role">
+                      <button
+                        class="acc-trigger"
+                        type="button"
+                        aria-expanded="true"
+                        aria-controls="acc-appmysite"
+                      >
+                        <div class="journey-dot" aria-hidden="true"></div>
+                        <div class="acc-title journey-role-title">
+                          <strong class="journey-org">AppMySite</strong>
+                          <span class="journey-role-name">SDE II • Product Runtime Owner</span>
+                          <span class="journey-date">Aug 2024 – Present</span>
+                        </div>
+                        <span class="acc-chevron" aria-hidden="true">⌄</span>
+                      </button>
+                      <div class="acc-panel open" id="acc-appmysite" role="region">
+                        <ul class="acc-list">
+                          <li>Owned iOS architecture decisions; reduced build configuration errors ~30% via modular structure.</li>
+                          <li>Improved cold-start time ~25% with lazy loading + memory audits using Instruments.</li>
+                          <li>Resolved 5+ crash clusters using Firebase Crashlytics; improved stability and crash-free sessions.</li>
+                          <li>Recently started contributing to Android apps in Kotlin using AI-assisted development (Cursor) over the last ~9 months.</li>
+                        </ul>
+                      </div>
+                    </div>
+
+                    <div class="acc-item journey-role">
+                      <button
+                        class="acc-trigger"
+                        type="button"
+                        aria-expanded="false"
+                        aria-controls="acc-opsfuse"
+                      >
+                        <div class="journey-dot" aria-hidden="true"></div>
+                        <div class="acc-title journey-role-title">
+                          <strong class="journey-org">Opsfuse Technology</strong>
+                          <span class="journey-role-name">Senior Software Engineer</span>
+                          <span class="journey-date">May 2021 – Aug 2024</span>
+                        </div>
+                        <span class="acc-chevron" aria-hidden="true">⌄</span>
+                      </button>
+                      <div class="acc-panel" id="acc-opsfuse" role="region">
+                        <ul class="acc-list">
+                          <li>Architected and shipped 3 production iOS apps (Swift + MVVM) supporting 50K+ users.</li>
+                          <li>Integrated 8+ REST APIs via Alamofire with robust error handling + caching.</li>
+                          <li>Introduced unit testing culture; improved coverage from ~10% to ~45%.</li>
+                          <li>Maintained compatibility across iOS 13–17 with &lt;1% force-close rate.</li>
+                        </ul>
+                      </div>
+                    </div>
+
+                    <div class="acc-item journey-role">
+                      <button
+                        class="acc-trigger"
+                        type="button"
+                        aria-expanded="false"
+                        aria-controls="acc-narola"
+                      >
+                        <div class="journey-dot" aria-hidden="true"></div>
+                        <div class="acc-title journey-role-title">
+                          <strong class="journey-org">Narola Infotech</strong>
+                          <span class="journey-role-name">Software Engineer → Technical Lead</span>
+                          <span class="journey-date">Jun 2017 – May 2021</span>
+                        </div>
+                        <span class="acc-chevron" aria-hidden="true">⌄</span>
+                      </button>
+                      <div class="acc-panel" id="acc-narola" role="region">
+                        <ul class="acc-list">
+                          <li>Promoted to Technical Lead; led a team of 4 iOS devs across 6 concurrent projects.</li>
+                          <li>Delivered Geokey (IoT access control) integrating TTLock, Noke, MasterLock Bluetooth SDKs.</li>
+                          <li>Reduced bug resolution time ~50% by introducing structured crash triage with Crashlytics.</li>
+                          <li>Conducted 100+ code reviews; established iOS coding standards still in use.</li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </article>
+
+              <article class="view" id="view-stack" data-view>
+                <div class="card stack-orbit-card">
+                  <div class="stack-heading">
+                    <p>Technical Toolkit</p>
+                    <h2>Mobile engineering orbit</h2>
+                  </div>
+
+                  <section class="skill-orbit" aria-label="Core mobile engineering skills">
+                    <div class="orbit-ring ring-one"></div>
+                    <div class="orbit-ring ring-two"></div>
+                    <div class="orbit-core">
+                      <span>Mobile App</span>
+                      <strong>Engineer</strong>
+                    </div>
+                    <div class="orbit-skill orbit-swift" title="Swift" aria-label="Swift" tabindex="0">
+                      <img class="skill-logo" src="./assets/stack-icons/swift.png" alt="" loading="lazy" />
+                    </div>
+                    <div class="orbit-skill orbit-swiftui" title="SwiftUI" aria-label="SwiftUI" tabindex="0">
+                      <img class="skill-logo" src="./assets/stack-icons/swiftui.png" alt="" loading="lazy" />
+                    </div>
+                    <div class="orbit-skill orbit-compose" title="Jetpack Compose" aria-label="Jetpack Compose" tabindex="0">
+                      <img class="skill-logo" src="./assets/stack-icons/compose.png" alt="" loading="lazy" />
+                    </div>
+                    <div class="orbit-skill orbit-kotlin" title="Kotlin" aria-label="Kotlin" tabindex="0">
+                      <img class="skill-logo" src="./assets/stack-icons/kotlin.svg" alt="" loading="lazy" />
+                    </div>
+                    <div class="orbit-skill orbit-ai" title="Prompt Engineering" aria-label="Prompt Engineering" tabindex="0">
+                      <img class="skill-logo" src="./assets/stack-icons/ai.png" alt="" loading="lazy" />
+                    </div>
+                    <div class="orbit-skill orbit-iot" title="IoT" aria-label="IoT" tabindex="0">
+                      <img class="skill-logo" src="./assets/stack-icons/iot.png" alt="" loading="lazy" />
+                    </div>
+                    <div class="orbit-skill orbit-php" title="PHP" aria-label="PHP" tabindex="0">
+                      <img class="skill-logo" src="./assets/stack-icons/php.png" alt="" loading="lazy" />
+                    </div>
+                    <div class="orbit-skill orbit-sql" title="SQL" aria-label="SQL" tabindex="0">
+                      <img class="skill-logo" src="./assets/stack-icons/sql.png" alt="" loading="lazy" />
+                    </div>
+                  </section>
+
+                  <section class="stack-capabilities" aria-label="Technical capability summary">
+                    <article class="stack-capability">
+                      <div class="stack-capability-icon">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                          <path d="M14 4 20 10 10 20H4v-6L14 4Z" />
+                          <path d="m13 5 6 6" />
+                        </svg>
+                      </div>
+                      <div>
+                        <strong>Build Native Apps</strong>
+                        <p>iOS apps using Swift and SwiftUI; Android apps using Kotlin and Jetpack Compose.</p>
+                      </div>
+                    </article>
+                    <article class="stack-capability">
+                      <div class="stack-capability-icon">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                          <rect x="4" y="4" width="6" height="6" rx="2" />
+                          <rect x="14" y="4" width="6" height="6" rx="2" />
+                          <rect x="9" y="14" width="6" height="6" rx="2" />
+                          <path d="M10 7h4M7 10v2l5 2 5-2v-2" />
+                        </svg>
+                      </div>
+                      <div>
+                        <strong>Architect Product Flows</strong>
+                        <p>Product architecture with MVVM and VIPER for cleaner screens, flows, and app boundaries.</p>
+                      </div>
+                    </article>
+                    <article class="stack-capability">
+                      <div class="stack-capability-icon">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                          <path d="M8 7V3M16 7V3M7 7h10v5a5 5 0 0 1-10 0V7Z" />
+                          <path d="M12 17v4M9 21h6" />
+                        </svg>
+                      </div>
+                      <div>
+                        <strong>Integrate Complex Systems</strong>
+                        <p>REST APIs, Firebase, push notifications, Socket.IO, and Bluetooth SDK integrations.</p>
+                      </div>
+                    </article>
+                    <article class="stack-capability">
+                      <div class="stack-capability-icon">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                          <path d="M12 3 20 7v5c0 5-3.4 8-8 9-4.6-1-8-4-8-9V7l8-4Z" />
+                          <path d="m8.5 12 2.2 2.2 4.8-5" />
+                        </svg>
+                      </div>
+                      <div>
+                        <strong>Stabilize Releases</strong>
+                        <p>Crashlytics, XCTest unit tests, Fastlane, CI/CD, GitHub, and Bitbucket workflows.</p>
+                      </div>
+                    </article>
+                  </section>
+                </div>
+              </article>
+
+              <article class="view" id="view-contact" data-view>
+                <div class="card contact-card">
+                  <div class="contact-heading">
+                    <p>Contact</p>
+                  </div>
+
+                  <div class="contact-profile" aria-label="Contact summary">
+                    <div class="contact-avatar">
+                      <img
+                        src="./assets/profile/profile_image.jpeg"
+                        alt="Harjeet Singh"
+                        onerror="this.remove()"
+                      />
+                      <span>HS</span>
+                    </div>
+                    <div>
+                      <strong>Harjeet Singh</strong>
+                      <span>Senior Mobile App Developer</span>
+                    </div>
+                  </div>
+
+                  <div class="contact-list">
+                    <a class="contact-row" href="mailto:harjeetsingh3108@gmail.com">
+                      <span class="contact-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24">
+                          <path d="M4 6h16v12H4z" />
+                          <path d="m4 7 8 6 8-6" />
+                        </svg>
+                      </span>
+                      <span>
+                        <strong>Email</strong>
+                        <em>harjeetsingh3108@gmail.com</em>
+                      </span>
+                    </a>
+
+                    <a class="contact-row" href="tel:+917405141153">
+                      <span class="contact-icon" aria-hidden="true">
+                        <svg viewBox="0 0 24 24">
+                          <path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.4 19.4 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2Z" />
+                        </svg>
+                      </span>
+                      <span>
+                        <strong>Phone</strong>
+                        <em>+91 7405141153</em>
+                      </span>
+                    </a>
+
+                    <a
+                      class="contact-row linkedin-profile-row"
+                      href="https://www.linkedin.com/in/kharjeet/"
+                      target="_blank"
+                      rel="noreferrer"
+                    >
+                      <span class="contact-photo-icon" aria-hidden="true">
+                        <img src="./assets/profile/profile_image.jpeg" alt="" loading="lazy" />
+                      </span>
+                      <span>
+                        <strong>LinkedIn Profile</strong>
+                        <em>linkedin.com/in/kharjeet</em>
+                      </span>
+                    </a>
+                  </div>
+
+                  <div class="contact-actions">
+                    <a
+                      id="resume-download"
+                      class="contact-action secondary"
+                      href="./assets/resume/Harjeet_Singh_iOS_Resume.pdf"
+                      target="_blank"
+                      rel="noreferrer"
+                    >
+                      Download Resume
+                    </a>
+                  </div>
+                </div>
+              </article>
+            </section>
+
+            <nav class="tab-bar" aria-label="App tabs">
+              <button class="tab active" data-target="home" type="button">
+                <svg
+                  class="tab-icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M3 10.5 12 3l9 7.5" />
+                  <path d="M5 9.8V21h14V9.8" />
+                </svg>
+                <span class="tab-label">Summary</span>
+              </button>
+              <button class="tab" data-target="projects" type="button">
+                <svg
+                  class="tab-icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M4 7h16" />
+                  <path d="M4 12h16" />
+                  <path d="M4 17h16" />
+                  <path d="M8 7v14" />
+                  <path d="M16 7v14" />
+                </svg>
+                <span class="tab-label">Apps</span>
+              </button>
+              <button class="tab" data-target="experience" type="button">
+                <svg
+                  class="tab-icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <circle cx="12" cy="12" r="3" />
+                  <path d="M12 2v4" />
+                  <path d="M22 12h-4" />
+                  <path d="M12 22v-4" />
+                  <path d="M2 12h4" />
+                  <path d="M20 4l-2 2" />
+                  <path d="M4 20l2-2" />
+                </svg>
+                <span class="tab-label">Journey</span>
+              </button>
+              <button class="tab" data-target="stack" type="button">
+                <svg
+                  class="tab-icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M8 9 5 12l3 3" />
+                  <path d="M16 9l3 3-3 3" />
+                  <path d="M14 5 10 19" />
+                </svg>
+                <span class="tab-label">Stack</span>
+              </button>
+              <button class="tab" data-target="contact" type="button">
+                <img
+                  class="tab-photo-icon"
+                  src="./assets/profile/profile_image.jpeg"
+                  alt=""
+                  aria-hidden="true"
+                  onerror="this.remove()"
+                />
+                <svg
+                  class="tab-icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M20 21a8 8 0 0 0-16 0" />
+                  <circle cx="12" cy="7" r="4" />
+                </svg>
+                <span class="tab-label">Contact</span>
+              </button>
+            </nav>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>

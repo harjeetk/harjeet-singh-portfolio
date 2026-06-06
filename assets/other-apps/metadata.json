@@ -1,0 +1,62 @@
+{
+  "parooz": {
+    "trackName": "Parooz Dating",
+    "subtitle": "Lifestyle",
+    "rating": 4.16667,
+    "ratingCount": 6,
+    "genre": "Lifestyle",
+    "version": "3.4",
+    "sellerName": "Tevis LLC",
+    "minimumOsVersion": "14.0",
+    "trackViewUrl": "https://apps.apple.com/us/app/parooz-dating/id1538520865?uo=4",
+    "icon": "./assets/other-apps/parooz.jpg"
+  },
+  "rinkrats": {
+    "trackName": "Rink Rats",
+    "subtitle": "Sports",
+    "rating": 4,
+    "ratingCount": 13,
+    "genre": "Sports",
+    "version": "2.3.24",
+    "sellerName": "Stickup LLC",
+    "minimumOsVersion": "16.0",
+    "trackViewUrl": "https://apps.apple.com/us/app/rink-rats/id1622957353?uo=4",
+    "icon": "./assets/other-apps/rinkrats.jpg"
+  },
+  "gorannet": {
+    "trackName": "GoranNet 4G",
+    "subtitle": "Utilities",
+    "rating": 4.00936,
+    "ratingCount": 427,
+    "genre": "Utilities",
+    "version": "4.0.5",
+    "sellerName": "GORANNET CO LTD",
+    "minimumOsVersion": "13.0",
+    "trackViewUrl": "https://apps.apple.com/us/app/gorannet-4g/id1477473056?uo=4",
+    "icon": "./assets/other-apps/gorannet.jpg"
+  },
+  "clubamerica": {
+    "trackName": "Club América",
+    "subtitle": "Sports",
+    "rating": 4.67692,
+    "ratingCount": 130,
+    "genre": "Sports",
+    "version": "6.7.0",
+    "sellerName": "Club de Futbol America S.A. de C.V.",
+    "minimumOsVersion": "16.6",
+    "trackViewUrl": "https://apps.apple.com/us/app/club-am%C3%A9rica/id1163187747?uo=4",
+    "icon": "./assets/other-apps/clubamerica.jpg"
+  },
+  "erranddriver": {
+    "trackName": "Errand Driver",
+    "subtitle": "Travel",
+    "rating": 4.16667,
+    "ratingCount": 6,
+    "genre": "Travel",
+    "version": "2.1.12",
+    "sellerName": "Boaz Bike LLC",
+    "minimumOsVersion": "9.0",
+    "trackViewUrl": "https://apps.apple.com/us/app/errand-driver/id1151738301?uo=4",
+    "icon": "./assets/other-apps/erranddriver.jpg"
+  }
+}

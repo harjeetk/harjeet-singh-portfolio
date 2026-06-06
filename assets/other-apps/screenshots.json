@@ -1,0 +1,25 @@
+{
+  "parooz": [
+    "./assets/other-apps/parooz/screen-1.png",
+    "./assets/other-apps/parooz/screen-2.png",
+    "./assets/other-apps/parooz/screen-3.png",
+    "./assets/other-apps/parooz/screen-4.png",
+    "./assets/other-apps/parooz/screen-5.png"
+  ],
+  "rinkrats": [
+    "./assets/other-apps/rinkrats/screen-1.png",
+    "./assets/other-apps/rinkrats/screen-2.png",
+    "./assets/other-apps/rinkrats/screen-3.png"
+  ],
+  "gorannet": [
+    "./assets/other-apps/gorannet/screen-1.png",
+    "./assets/other-apps/gorannet/screen-2.png",
+    "./assets/other-apps/gorannet/screen-3.png"
+  ],
+  "clubamerica": [],
+  "erranddriver": [
+    "./assets/other-apps/erranddriver/screen-1.png",
+    "./assets/other-apps/erranddriver/screen-2.png",
+    "./assets/other-apps/erranddriver/screen-3.png"
+  ]
+}
