@@ -30,6 +30,64 @@ const detailContributions = document.getElementById("detail-contributions");
 const detailComparisons = document.getElementById("detail-comparisons");
 
 const projectData = {
+  gomoney: {
+    title: "ANZ goMoney",
+    icon: "ANZ",
+    category: "Finance • Mobile banking app by ANZ New Zealand",
+    role: "Mobile Application Developer (EY)",
+    scale: "ANZ New Zealand • Nov 2026 – Present",
+    description:
+      "ANZ goMoney is ANZ New Zealand’s mobile banking app for everyday banking — checking balances with Quick Balance, moving money, automatic payments, notifications, sending money to NZ accounts by mobile number, overseas payments, statements, card management, home loan and KiwiSaver. I am currently working on GoMoney at EY, on client engagement with ANZ since November 2026.",
+    link: "https://www.anz.co.nz/banking-with-anz/ways-to-bank/gomoney/",
+    linkLabel: "About ANZ goMoney",
+    showcaseKicker: "Current Project",
+    showcaseTitle: "Everyday banking for ANZ New Zealand customers",
+    shots: [
+      {
+        title: "Everyday Banking",
+        eyebrow: "ANZ goMoney",
+        detail: "Balances, Quick Balance and moving money between accounts.",
+      },
+      {
+        title: "Payments",
+        eyebrow: "ANZ goMoney",
+        detail: "Automatic payments, sending money to NZ accounts by mobile number, and overseas payments.",
+      },
+      {
+        title: "Cards & Statements",
+        eyebrow: "ANZ goMoney",
+        detail: "Card management, statements and notifications for account activity.",
+      },
+      {
+        title: "Home Loan & KiwiSaver",
+        eyebrow: "ANZ goMoney",
+        detail: "Home loan and KiwiSaver visibility alongside everyday banking.",
+      },
+    ],
+    impact: [
+      ["Nov 2026", "engagement start"],
+      ["Current", "project at EY"],
+      ["4.2★", "Google Play rating"],
+      ["22.7K", "Google Play reviews"],
+    ],
+    challenges: [
+      {
+        problem: "Everyday banking journeys have to stay reliable and secure for ANZ New Zealand customers.",
+        solution: "Currently working on the ANZ GoMoney app at EY, on client engagement with ANZ since November 2026.",
+        result: "Ongoing — current project.",
+      },
+    ],
+    stack: ["iOS Development", "Swift", "SwiftUI", "Mobile Banking", "Clean Architecture", "Release Reliability"],
+    contributions: [
+      "Current project at EY",
+      "Client engagement with ANZ",
+      "Mobile app development",
+      "Production banking app delivery",
+    ],
+    comparisons: [
+      { label: "Engagement", before: "Nov 2026", after: "Current", value: 100 },
+    ],
+  },
   onsurity: {
     title: "Onsurity - Employee Healthcare",
     icon: "OS",
