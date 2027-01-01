@@ -30,6 +30,66 @@ const detailContributions = document.getElementById("detail-contributions");
 const detailComparisons = document.getElementById("detail-comparisons");
 
 const projectData = {
+  gomoney: {
+    title: "ANZ goMoney",
+    icon: "ANZ",
+    iconImage: "./assets/anz/anz-logo.svg",
+    iconLogo: true,
+    category: "Finance • Mobile banking app by ANZ New Zealand",
+    role: "Mobile Application Developer (EY)",
+    scale: "ANZ New Zealand • Nov 2026 – Present",
+    description:
+      "ANZ goMoney is ANZ New Zealand’s mobile banking app for everyday banking — checking balances with Quick Balance, moving money, automatic payments, notifications, sending money to NZ accounts by mobile number, overseas payments, statements, card management, home loan and KiwiSaver. I am currently working on GoMoney at EY, on client engagement with ANZ since November 2026.",
+    link: "https://www.anz.co.nz/banking-with-anz/ways-to-bank/gomoney/",
+    linkLabel: "About ANZ goMoney",
+    showcaseKicker: "Current Project",
+    showcaseTitle: "Everyday banking for ANZ New Zealand customers",
+    shots: [
+      {
+        title: "Everyday Banking",
+        eyebrow: "ANZ goMoney",
+        detail: "Balances, Quick Balance and moving money between accounts.",
+      },
+      {
+        title: "Payments",
+        eyebrow: "ANZ goMoney",
+        detail: "Automatic payments, sending money to NZ accounts by mobile number, and overseas payments.",
+      },
+      {
+        title: "Cards & Statements",
+        eyebrow: "ANZ goMoney",
+        detail: "Card management, statements and notifications for account activity.",
+      },
+      {
+        title: "Home Loan & KiwiSaver",
+        eyebrow: "ANZ goMoney",
+        detail: "Home loan and KiwiSaver visibility alongside everyday banking.",
+      },
+    ],
+    impact: [
+      ["Nov 2026", "engagement start"],
+      ["Current", "project at EY"],
+      ["4.2★", "Google Play rating"],
+      ["22.7K", "Google Play reviews"],
+    ],
+    challenges: [
+      {
+        problem: "Everyday banking journeys have to stay reliable and secure for ANZ New Zealand customers.",
+        solution: "Currently working on the ANZ GoMoney app at EY, on client engagement with ANZ since November 2026.",
+        result: "Ongoing — current project.",
+      },
+    ],
+    stack: ["iOS Development", "Swift", "SwiftUI", "Mobile Banking", "Clean Architecture", "Release Reliability"],
+    contributions: [
+      "Current project at EY",
+      "Client engagement with ANZ",
+      "Mobile app development",
+      "Production banking app delivery",
+    ],
+    comparisons: [
+      { label: "Engagement", before: "Nov 2026", after: "Current", value: 100 },
+    ],
+  },
   onsurity: {
     title: "Onsurity - Employee Healthcare",
     icon: "OS",
@@ -654,15 +714,22 @@ function setActiveView(target) {
   views.forEach((view) => {
     const isMatch = view.id === `view-${target}`;
     view.classList.toggle("active", isMatch);
+    view.setAttribute("aria-hidden", String(!isMatch));
+    if ("inert" in view) view.inert = !isMatch;
     if (isMatch) view.scrollTop = 0;
   });
 }
 
 function setActiveTab(target) {
   tabs.forEach((tab) => {
-    tab.classList.toggle("active", tab.dataset.target === target);
+    const isActive = tab.dataset.target === target;
+    tab.classList.toggle("active", isActive);
+    tab.setAttribute("aria-selected", String(isActive));
+    tab.tabIndex = isActive ? 0 : -1;
   });
 }
+
+let lastProjectTrigger = null;
 
 function activateTab(target) {
   document.body.removeAttribute("data-active-project");
@@ -670,9 +737,10 @@ function activateTab(target) {
   setActiveView(target);
 }
 
-function openProjectDetail(key) {
+function openProjectDetail(key, trigger) {
   const project = projectData[key];
   if (!project || !detailTitle || !detailShots) return;
+  if (trigger) lastProjectTrigger = trigger;
 
   detailTitle.textContent = project.title;
   detailDescription.textContent = project.description;
@@ -687,6 +755,7 @@ function openProjectDetail(key) {
   detailIcon.textContent = "";
   detailIcon.style.backgroundImage = "";
   detailIcon.classList.toggle("has-image", Boolean(project.iconImage));
+  detailIcon.classList.toggle("has-logo", Boolean(project.iconLogo));
   if (project.iconImage) {
     detailIcon.style.backgroundImage = `url("${project.iconImage}")`;
     detailIcon.setAttribute("aria-label", `${project.title} app icon`);
@@ -722,7 +791,19 @@ function openProjectDetail(key) {
   revealSections.forEach((section) => section.classList.remove("is-visible"));
   requestAnimationFrame(() => {
     revealSections.forEach((section) => section.classList.add("is-visible"));
+    if (projectBackBtn) projectBackBtn.focus({ preventScroll: true });
   });
+}
+
+function closeProjectDetail() {
+  activateTab("projects");
+  const trigger = lastProjectTrigger;
+  if (trigger && !trigger.classList.contains("is-filtered-out")) {
+    trigger.focus({ preventScroll: true });
+  } else {
+    const projectsTab = document.getElementById("tab-projects");
+    if (projectsTab) projectsTab.focus({ preventScroll: true });
+  }
 }
 
 function renderScreenshots(shots) {
@@ -844,14 +925,21 @@ function renderComparisons(items) {
   });
 }
 
-tabs.forEach((tab) => {
+tabs.forEach((tab, index) => {
   tab.addEventListener("click", () => {
     activateTab(tab.dataset.target);
   });
   tab.addEventListener("keydown", (event) => {
-    if (event.key === "Enter" || event.key === " ") {
-      activateTab(tab.dataset.target);
-    }
+    let nextIndex = null;
+    if (event.key === "ArrowRight") nextIndex = (index + 1) % tabs.length;
+    else if (event.key === "ArrowLeft") nextIndex = (index - 1 + tabs.length) % tabs.length;
+    else if (event.key === "Home") nextIndex = 0;
+    else if (event.key === "End") nextIndex = tabs.length - 1;
+    if (nextIndex === null) return;
+    event.preventDefault();
+    const nextTab = tabs[nextIndex];
+    activateTab(nextTab.dataset.target);
+    nextTab.focus({ preventScroll: true });
   });
 });
 
@@ -925,38 +1013,62 @@ accTriggers.forEach((trigger) => {
   });
 });
 
+function syncOrbitPressed() {
+  orbitSkills.forEach((item) => {
+    item.setAttribute("aria-pressed", String(item.classList.contains("is-active")));
+  });
+}
+
 orbitSkills.forEach((skill) => {
   skill.addEventListener("click", () => {
     orbitSkills.forEach((item) => {
       if (item !== skill) item.classList.remove("is-active");
     });
     skill.classList.toggle("is-active");
+    syncOrbitPressed();
   });
 
   skill.addEventListener("keydown", (event) => {
-    if (event.key === "Escape") {
+    if (event.key === "Enter" || event.key === " ") {
+      event.preventDefault();
+      skill.click();
+    } else if (event.key === "Escape") {
       skill.classList.remove("is-active");
+      syncOrbitPressed();
     }
   });
 });
 
 projectItems.forEach((item) => {
   item.addEventListener("click", () => {
-    openProjectDetail(item.dataset.project);
+    openProjectDetail(item.dataset.project, item);
   });
   item.addEventListener("keydown", (event) => {
     if (event.key === "Enter" || event.key === " ") {
       event.preventDefault();
-      openProjectDetail(item.dataset.project);
+      openProjectDetail(item.dataset.project, item);
     }
   });
 });
 
 if (projectBackBtn) {
-  projectBackBtn.addEventListener("click", () => {
-    activateTab("projects");
-  });
+  projectBackBtn.addEventListener("click", closeProjectDetail);
 }
+
+document.getElementById("view-project-detail")?.addEventListener("keydown", (event) => {
+  if (event.key === "Escape") closeProjectDetail();
+});
+
+// If the official logo asset fails to load, fall back to the text tile.
+document.querySelectorAll("img[data-fallback-text]").forEach((img) => {
+  img.addEventListener("error", () => {
+    const fallback = document.createElement("span");
+    fallback.className = "project-icon project-icon-fallback";
+    fallback.setAttribute("aria-hidden", "true");
+    fallback.textContent = img.dataset.fallbackText;
+    img.replaceWith(fallback);
+  });
+});
 
 descriptionToggle?.addEventListener("click", () => {
   const isExpanded = detailDescription.classList.toggle("is-expanded");
