@@ -12,7 +12,7 @@
 
   /* Typography */
   --text: rgba(255, 255, 255, 0.95);
-  --muted: rgba(165, 184, 206, 0.82);
+  --muted: rgba(186, 203, 224, 0.92);
 
   /* Single accent family (electric cyan) */
   --accent: #39b7ff;
@@ -504,7 +504,7 @@ body[data-active-view="project-detail"] .tab-bar {
   color: color-mix(in srgb, var(--accent-2) 92%, white 8%);
   background: rgba(138, 217, 255, 0.1);
   border: 1px solid rgba(138, 217, 255, 0.14);
-  font-size: 10px;
+  font-size: 12px;
   font-weight: 900;
   line-height: 1;
 }
@@ -546,7 +546,7 @@ body[data-active-view="project-detail"] .tab-bar {
   display: block;
   margin-top: 5px;
   color: var(--muted);
-  font-size: 10px;
+  font-size: 12px;
   font-weight: 850;
   line-height: 1.12;
 }
@@ -563,7 +563,7 @@ body[data-active-view="project-detail"] .tab-bar {
 .summary-focus > span {
   display: block;
   color: var(--accent-2);
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 900;
   line-height: 1;
 }
@@ -583,7 +583,7 @@ body[data-active-view="project-detail"] .tab-bar {
   color: color-mix(in srgb, var(--accent-2) 92%, white 8%);
   background: rgba(138, 217, 255, 0.1);
   border: 1px solid rgba(138, 217, 255, 0.14);
-  font-size: 10px;
+  font-size: 12px;
   font-weight: 900;
   line-height: 1;
 }
@@ -606,7 +606,7 @@ body[data-active-view="project-detail"] .tab-bar {
   color: color-mix(in srgb, var(--accent-2) 92%, white 8%);
   background: rgba(138, 217, 255, 0.1);
   border: 1px solid rgba(138, 217, 255, 0.14);
-  font-size: 10px;
+  font-size: 12px;
   font-weight: 900;
   line-height: 1;
 }
@@ -632,7 +632,7 @@ body[data-active-view="project-detail"] .tab-bar {
 .summary-value span {
   display: block;
   color: var(--accent-2);
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 900;
   line-height: 1;
 }
@@ -807,7 +807,7 @@ body[data-active-view="project-detail"] .tab-bar {
   display: block;
   margin-top: 5px;
   color: var(--muted);
-  font-size: 10px;
+  font-size: 12px;
   font-weight: 800;
   line-height: 1.15;
 }
@@ -899,7 +899,7 @@ body[data-active-view="project-detail"] .tab-bar {
   color: color-mix(in srgb, var(--accent-2) 92%, white 8%);
   background: rgba(138, 217, 255, 0.1);
   border: 1px solid rgba(138, 217, 255, 0.14);
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 900;
   line-height: 1;
   white-space: normal;
@@ -1016,7 +1016,7 @@ body[data-active-view="project-detail"] .tab-bar {
   cursor: pointer;
   color: color-mix(in srgb, var(--accent-2) 92%, white 8%);
   background: rgba(138, 217, 255, 0.1);
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 900;
   line-height: 1;
   transition: color 160ms ease, background 160ms ease, border-color 160ms ease, transform 160ms ease;
@@ -1151,7 +1151,7 @@ body[data-active-view="project-detail"] .tab-bar {
   background: rgba(138, 217, 255, 0.1);
   border: 1px solid rgba(138, 217, 255, 0.14);
   font-style: normal;
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 900;
   line-height: 1;
   white-space: nowrap;
@@ -1192,7 +1192,7 @@ body[data-active-view="project-detail"] .tab-bar {
 .other-projects-heading p {
   margin: 0 0 4px;
   color: var(--accent-2);
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 800;
 }
 
@@ -1238,7 +1238,7 @@ body[data-active-view="project-detail"] .tab-bar {
 .other-project-item span {
   width: 100%;
   color: color-mix(in srgb, var(--text) 86%, white 14%);
-  font-size: 10.5px;
+  font-size: 12px;
   font-weight: 700;
   line-height: 1.1;
   white-space: nowrap;
@@ -1408,7 +1408,7 @@ body[data-active-view="project-detail"] .tab-bar {
   background: rgba(8, 18, 31, 0.92);
   border: 1px solid rgba(138, 217, 255, 0.24);
   box-shadow: 0 12px 24px rgba(0, 0, 0, 0.28);
-  font-size: 10px;
+  font-size: 12px;
   font-weight: 850;
   line-height: 1.15;
   opacity: 0;
@@ -1525,7 +1525,7 @@ body[data-active-view="project-detail"] .tab-bar {
 .skill-logo text {
   fill: currentColor;
   stroke: none;
-  font-size: 10px;
+  font-size: 12px;
   font-weight: 950;
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 }
@@ -2123,7 +2123,7 @@ body[data-active-view="project-detail"] .tab-bar {
   align-items: flex-start;
   padding: 5px 18px 0;
   color: rgba(255, 255, 255, 0.72);
-  font-size: 10px;
+  font-size: 12px;
 }
 
 .shot-screen {
@@ -2206,7 +2206,7 @@ body[data-active-view="project-detail"] .tab-bar {
 .shot-caption span {
   display: block;
   color: var(--accent-2);
-  font-size: 10.5px;
+  font-size: 12px;
   font-weight: 800;
   letter-spacing: 0.2px;
 }
@@ -2266,7 +2266,7 @@ body[data-active-view="project-detail"] .tab-bar {
 .impact-card span {
   margin-top: 5px;
   color: var(--muted);
-  font-size: 10px;
+  font-size: 12px;
   font-weight: 850;
   line-height: 1.15;
   position: relative;
@@ -2330,7 +2330,7 @@ body[data-active-view="project-detail"] .tab-bar {
   display: block;
   margin-top: 6px;
   color: var(--muted);
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 750;
   line-height: 1.3;
 }
@@ -2385,7 +2385,7 @@ body[data-active-view="project-detail"] .tab-bar {
 
 .comparison-card > span {
   color: var(--muted);
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 850;
 }
 
@@ -2526,7 +2526,7 @@ body[data-active-view="project-detail"] .tab-bar {
   align-items: center;
   justify-content: center;
   text-align: center;
-  font-size: 11px;
+  font-size: 12px;
   color: var(--text);
   background: var(--shot-grad);
 }
@@ -2632,7 +2632,7 @@ a {
   border-radius: 20px;
   background: transparent;
   color: color-mix(in srgb, var(--muted) 88%, white 12%);
-  font-size: 11px;
+  font-size: 12px;
   padding: 7px 4px;
   cursor: pointer;
   transition:
@@ -2719,7 +2719,7 @@ a {
 
 .tab-label {
   max-width: 100%;
-  font-size: 10px;
+  font-size: 12px;
   font-weight: 650;
   line-height: 1;
   position: relative;
@@ -2851,5 +2851,64 @@ body[data-active-view="project-detail"] .orb-3 {
 
   .phone-screen {
     border-radius: 40px;
+  }
+}
+
+/* --- UI fixes: logo tile, focus, reduced motion --- */
+.project-icon-logo {
+  object-fit: contain;
+  background: #ffffff;
+  padding: 7px;
+}
+
+.app-icon.has-logo {
+  background-color: #ffffff;
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-origin: content-box;
+  padding: 8px;
+  color: transparent;
+  overflow: hidden;
+}
+
+.tab:focus-visible,
+.app-filter:focus-visible,
+.case-back:focus-visible,
+.description-toggle:focus-visible,
+.acc-trigger:focus-visible,
+.orbit-skill:focus-visible,
+.view:focus-visible {
+  outline: 2px solid var(--accent-2);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  body::after,
+  .bg-orb,
+  .orbit-ring,
+  .orbit-skill,
+  .phone-shot,
+  .comparison-bar i {
+    animation: none !important;
+  }
+
+  .view {
+    transform: none;
+  }
+
+  .project-item:hover,
+  .app-filter:hover,
+  .app-store-list .project-item:hover {
+    transform: none;
   }
 }

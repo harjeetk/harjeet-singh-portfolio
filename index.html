@@ -8,6 +8,34 @@
       content="Harjeet Singh - iOS Developer at EY, Bengaluru, currently working on the ANZ GoMoney app. Mobile app portfolio designed as an iPhone app experience."
     />
     <title>Harjeet Singh - iOS Portfolio</title>
+    <meta name="theme-color" content="#050816" />
+    <link rel="icon" type="image/jpeg" href="./assets/profile/profile_image.jpeg" />
+    <link rel="apple-touch-icon" href="./assets/profile/profile_image.jpeg" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Harjeet Singh - iOS Portfolio" />
+    <meta property="og:title" content="Harjeet Singh - iOS Developer at EY" />
+    <meta
+      property="og:description"
+      content="iOS Developer at EY, Bengaluru, currently working on the ANZ GoMoney app. Mobile app portfolio designed as an iPhone app experience."
+    />
+    <meta
+      property="og:url"
+      content="https://harjeetk.github.io/harjeet-singh-portfolio/"
+    />
+    <meta
+      property="og:image"
+      content="https://harjeetk.github.io/harjeet-singh-portfolio/assets/profile/profile_image.jpeg"
+    />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Harjeet Singh - iOS Developer at EY" />
+    <meta
+      name="twitter:description"
+      content="iOS Developer at EY, Bengaluru, currently working on the ANZ GoMoney app."
+    />
+    <meta
+      name="twitter:image"
+      content="https://harjeetk.github.io/harjeet-singh-portfolio/assets/profile/profile_image.jpeg"
+    />
     <link rel="stylesheet" href="./style.css" />
   </head>
   <body>
@@ -44,7 +72,7 @@
             </header>
 
             <section class="screen-content">
-              <article class="view active" id="view-home" data-view>
+              <article class="view active" id="view-home" data-view role="tabpanel" aria-labelledby="tab-home" tabindex="0">
                 <div class="card summary-card">
                   <div class="summary-heading">
                     <p>Summary</p>
@@ -119,46 +147,55 @@
                 </div>
               </article>
 
-              <article class="view" id="view-projects" data-view>
+              <article class="view" id="view-projects" data-view role="tabpanel" aria-labelledby="tab-projects" tabindex="0" aria-hidden="true" inert>
                 <div class="card apps-card">
                   <div class="apps-heading">
                     <p>App Store Showcase</p>
                     <h2>Featured Apps</h2>
                   </div>
                   <div class="app-filter-bar" aria-label="Filter apps by feature">
-                    <button class="app-filter active" type="button" data-filter="all">
+                    <button class="app-filter active" type="button" data-filter="all" aria-pressed="true">
                       All
                     </button>
-                    <button class="app-filter" type="button" data-filter="chat">
+                    <button class="app-filter" type="button" data-filter="finance" aria-pressed="false">
+                      Finance
+                    </button>
+                    <button class="app-filter" type="button" data-filter="chat" aria-pressed="false">
                       Chat
                     </button>
-                    <button class="app-filter" type="button" data-filter="dating">
+                    <button class="app-filter" type="button" data-filter="dating" aria-pressed="false">
                       Dating
                     </button>
-                    <button class="app-filter" type="button" data-filter="social">
+                    <button class="app-filter" type="button" data-filter="social" aria-pressed="false">
                       Social
                     </button>
-                    <button class="app-filter" type="button" data-filter="location">
+                    <button class="app-filter" type="button" data-filter="location" aria-pressed="false">
                       Location
                     </button>
-                    <button class="app-filter" type="button" data-filter="notification">
+                    <button class="app-filter" type="button" data-filter="notification" aria-pressed="false">
                       Notification
                     </button>
-                    <button class="app-filter" type="button" data-filter="iot">
+                    <button class="app-filter" type="button" data-filter="iot" aria-pressed="false">
                       IoT
                     </button>
                   </div>
                   <ul class="project-list app-store-list" id="projects-list">
-                    <li class="project-item" data-project="gomoney" data-tags="notification finance banking" tabindex="0">
-                      <span class="project-icon project-icon-fallback" aria-hidden="true">ANZ</span>
+                    <li class="project-item" data-project="gomoney" data-tags="notification finance banking" tabindex="0" role="button" aria-label="ANZ goMoney, mobile banking. View details">
+                      <img
+                        class="project-icon project-icon-logo"
+                        src="./assets/anz/anz-logo.svg"
+                        alt="ANZ goMoney"
+                        data-fallback-text="ANZ"
+                        loading="lazy"
+                      />
                       <div class="project-copy">
                         <strong>ANZ goMoney</strong>
-                        <span>Mobile banking &bull; ANZ New Zealand</span>
-                        <em>Current project at EY</em>
+                        <span>ANZ New Zealand</span>
+                        <em>Mobile banking</em>
                       </div>
                       <span class="project-chevron" aria-hidden="true"></span>
                     </li>
-                    <li class="project-item" data-project="appmysite" data-tags="notification" tabindex="0">
+                    <li class="project-item" data-project="appmysite" data-tags="notification" tabindex="0" role="button" aria-label="AppMySite. View details">
                       <img
                         class="project-icon"
                         src="./assets/appmysite/appmysite.webp"
@@ -172,7 +209,7 @@
                       </div>
                       <span class="project-chevron" aria-hidden="true"></span>
                     </li>
-                    <li class="project-item" data-project="instahop" data-tags="location notification" tabindex="0">
+                    <li class="project-item" data-project="instahop" data-tags="location notification" tabindex="0" role="button" aria-label="instaHOP. View details">
                       <img
                         class="project-icon"
                         src="./assets/instahop/icon.png"
@@ -186,7 +223,7 @@
                       </div>
                       <span class="project-chevron" aria-hidden="true"></span>
                     </li>
-                    <li class="project-item" data-project="parooz" data-tags="chat dating social location notification" tabindex="0">
+                    <li class="project-item" data-project="parooz" data-tags="chat dating social location notification" tabindex="0" role="button" aria-label="Parooz. View details">
                       <img
                         class="project-icon"
                         src="./assets/other-apps/parooz.jpg"
@@ -200,7 +237,7 @@
                       </div>
                       <span class="project-chevron" aria-hidden="true"></span>
                     </li>
-                    <li class="project-item" data-project="geokey" data-tags="location notification iot" tabindex="0">
+                    <li class="project-item" data-project="geokey" data-tags="location notification iot" tabindex="0" role="button" aria-label="Geokey. View details">
                       <img
                         class="project-icon"
                         src="./assets/geokey/icon.jpg"
@@ -214,7 +251,7 @@
                       </div>
                       <span class="project-chevron" aria-hidden="true"></span>
                     </li>
-                    <li class="project-item" data-project="onsurity" data-tags="chat notification" tabindex="0">
+                    <li class="project-item" data-project="onsurity" data-tags="chat notification" tabindex="0" role="button" aria-label="Onsurity. View details">
                       <img
                         class="project-icon"
                         src="./assets/onsurity/icon.jpg"
@@ -262,14 +299,14 @@
                 </div>
               </article>
 
-              <article class="view case-study-view" id="view-project-detail" data-view>
+              <article class="view case-study-view" id="view-project-detail" data-view role="region" aria-label="Project details" aria-hidden="true" inert>
                 <button class="case-back" id="project-back-btn" type="button">
                   Back to Apps
                 </button>
 
                 <section class="case-hero reveal-section">
                   <div class="case-spotlight"></div>
-                  <div class="app-icon has-image" id="detail-icon" style="background-image: url('./assets/onsurity/icon.jpg')" aria-label="Onsurity - Employee Healthcare app icon"></div>
+                  <div class="app-icon has-image" id="detail-icon" role="img" style="background-image: url('./assets/onsurity/icon.jpg')" aria-label="Onsurity - Employee Healthcare app icon"></div>
                   <p class="case-kicker" id="detail-category">
                     Health &amp; Fitness app by Onsurity
                   </p>
@@ -380,7 +417,7 @@
                 </a>
               </article>
 
-              <article class="view" id="view-experience" data-view>
+              <article class="view" id="view-experience" data-view role="tabpanel" aria-labelledby="tab-experience" tabindex="0" aria-hidden="true" inert>
                 <div class="card journey-card">
                   <div class="journey-heading">
                     <p>Career Journey</p>
@@ -504,7 +541,7 @@
                 </div>
               </article>
 
-              <article class="view" id="view-stack" data-view>
+              <article class="view" id="view-stack" data-view role="tabpanel" aria-labelledby="tab-stack" tabindex="0" aria-hidden="true" inert>
                 <div class="card stack-orbit-card">
                   <div class="stack-heading">
                     <p>Technical Toolkit</p>
@@ -518,28 +555,28 @@
                       <span>Mobile App</span>
                       <strong>Engineer</strong>
                     </div>
-                    <div class="orbit-skill orbit-swift" title="Swift" aria-label="Swift" tabindex="0">
+                    <div class="orbit-skill orbit-swift" title="Swift" aria-label="Swift" tabindex="0" role="button" aria-pressed="false">
                       <img class="skill-logo" src="./assets/stack-icons/swift.png" alt="" loading="lazy" />
                     </div>
-                    <div class="orbit-skill orbit-swiftui" title="SwiftUI" aria-label="SwiftUI" tabindex="0">
+                    <div class="orbit-skill orbit-swiftui" title="SwiftUI" aria-label="SwiftUI" tabindex="0" role="button" aria-pressed="false">
                       <img class="skill-logo" src="./assets/stack-icons/swiftui.png" alt="" loading="lazy" />
                     </div>
-                    <div class="orbit-skill orbit-compose" title="Jetpack Compose" aria-label="Jetpack Compose" tabindex="0">
+                    <div class="orbit-skill orbit-compose" title="Jetpack Compose" aria-label="Jetpack Compose" tabindex="0" role="button" aria-pressed="false">
                       <img class="skill-logo" src="./assets/stack-icons/compose.png" alt="" loading="lazy" />
                     </div>
-                    <div class="orbit-skill orbit-kotlin" title="Kotlin" aria-label="Kotlin" tabindex="0">
+                    <div class="orbit-skill orbit-kotlin" title="Kotlin" aria-label="Kotlin" tabindex="0" role="button" aria-pressed="false">
                       <img class="skill-logo" src="./assets/stack-icons/kotlin.svg" alt="" loading="lazy" />
                     </div>
-                    <div class="orbit-skill orbit-ai" title="Prompt Engineering" aria-label="Prompt Engineering" tabindex="0">
+                    <div class="orbit-skill orbit-ai" title="Prompt Engineering" aria-label="Prompt Engineering" tabindex="0" role="button" aria-pressed="false">
                       <img class="skill-logo" src="./assets/stack-icons/ai.png" alt="" loading="lazy" />
                     </div>
-                    <div class="orbit-skill orbit-iot" title="IoT" aria-label="IoT" tabindex="0">
+                    <div class="orbit-skill orbit-iot" title="IoT" aria-label="IoT" tabindex="0" role="button" aria-pressed="false">
                       <img class="skill-logo" src="./assets/stack-icons/iot.png" alt="" loading="lazy" />
                     </div>
-                    <div class="orbit-skill orbit-php" title="PHP" aria-label="PHP" tabindex="0">
+                    <div class="orbit-skill orbit-php" title="PHP" aria-label="PHP" tabindex="0" role="button" aria-pressed="false">
                       <img class="skill-logo" src="./assets/stack-icons/php.png" alt="" loading="lazy" />
                     </div>
-                    <div class="orbit-skill orbit-sql" title="SQL" aria-label="SQL" tabindex="0">
+                    <div class="orbit-skill orbit-sql" title="SQL" aria-label="SQL" tabindex="0" role="button" aria-pressed="false">
                       <img class="skill-logo" src="./assets/stack-icons/sql.png" alt="" loading="lazy" />
                     </div>
                   </section>
@@ -599,7 +636,7 @@
                 </div>
               </article>
 
-              <article class="view" id="view-contact" data-view>
+              <article class="view" id="view-contact" data-view role="tabpanel" aria-labelledby="tab-contact" tabindex="0" aria-hidden="true" inert>
                 <div class="card contact-card">
                   <div class="contact-heading">
                     <p>Contact</p>
@@ -677,8 +714,8 @@
               </article>
             </section>
 
-            <nav class="tab-bar" aria-label="App tabs">
-              <button class="tab active" data-target="home" type="button">
+            <nav class="tab-bar" aria-label="App tabs" role="tablist">
+              <button class="tab active" id="tab-home" data-target="home" type="button" role="tab" aria-selected="true" aria-controls="view-home" tabindex="0">
                 <svg
                   class="tab-icon"
                   viewBox="0 0 24 24"
@@ -694,7 +731,7 @@
                 </svg>
                 <span class="tab-label">Summary</span>
               </button>
-              <button class="tab" data-target="projects" type="button">
+              <button class="tab" id="tab-projects" data-target="projects" type="button" role="tab" aria-selected="false" aria-controls="view-projects" tabindex="-1">
                 <svg
                   class="tab-icon"
                   viewBox="0 0 24 24"
@@ -713,7 +750,7 @@
                 </svg>
                 <span class="tab-label">Apps</span>
               </button>
-              <button class="tab" data-target="experience" type="button">
+              <button class="tab" id="tab-experience" data-target="experience" type="button" role="tab" aria-selected="false" aria-controls="view-experience" tabindex="-1">
                 <svg
                   class="tab-icon"
                   viewBox="0 0 24 24"
@@ -734,7 +771,7 @@
                 </svg>
                 <span class="tab-label">Journey</span>
               </button>
-              <button class="tab" data-target="stack" type="button">
+              <button class="tab" id="tab-stack" data-target="stack" type="button" role="tab" aria-selected="false" aria-controls="view-stack" tabindex="-1">
                 <svg
                   class="tab-icon"
                   viewBox="0 0 24 24"
@@ -751,7 +788,7 @@
                 </svg>
                 <span class="tab-label">Stack</span>
               </button>
-              <button class="tab" data-target="contact" type="button">
+              <button class="tab" id="tab-contact" data-target="contact" type="button" role="tab" aria-selected="false" aria-controls="view-contact" tabindex="-1">
                 <img
                   class="tab-photo-icon"
                   src="./assets/profile/profile_image.jpeg"
